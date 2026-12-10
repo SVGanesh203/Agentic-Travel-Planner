@@ -531,7 +531,8 @@ def plan_trip(origin, destination, days):
             result.get("recommendation")
             or (
                 "The recommendation agent did not return "
-                "an itinerary. Check your Gemini API configuration."
+                "an itinerary. Check that Ollama is running "
+                "and llama3.2:3b is installed."
             )
         )
 
